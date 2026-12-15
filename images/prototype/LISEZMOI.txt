@@ -1,0 +1,3 @@
+Déposer ici les photographies du prototype (JPG ou PNG),
+puis les déclarer dans config.js (rubrique « photos ») :
+  { file: "images/prototype/maquette.jpg", caption: "Maquette hospitalière" }

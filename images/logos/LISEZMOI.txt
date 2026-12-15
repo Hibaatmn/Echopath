@@ -1,0 +1,4 @@
+Déposer ici les logos officiels (PNG ou SVG, fond transparent conseillé) :
+  - ensa-berrechid.png
+  - universite-hassan-premier.png
+puis renseigner leurs chemins dans config.js (rubrique « logos »).
